@@ -1,0 +1,4 @@
+sequence_id,chunk_number,length,gc_content,is_valid
+sequence_1,1,20,50.0,True
+sequence_2,1,20,50.0,True
+sequence_3,1,20,50.0,True
